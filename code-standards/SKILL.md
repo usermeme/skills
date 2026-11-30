@@ -78,6 +78,7 @@ Apply SOLID across all modules:
 ## Implementation Defaults _(JS/TS)_
 
 - **Arrow functions**: `const myFunction = () => {}` over `function` declarations.
+- **Props objects**: one props object per function by default, always past two parameters, and one signature style per family of functions (see [references/typescript.md](references/typescript.md#function-signatures)).
 - **`async/await`** over `.then()` chains.
 - **`Promise.all`** for independent async work — never await sequentially what can run in parallel.
 
